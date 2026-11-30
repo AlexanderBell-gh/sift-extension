@@ -43,7 +43,7 @@ The overlay shows: regular price, loyalty price (Clubcard/Nectar/More Card/My Wa
 | ASDA | Full | Rollback promotions, multi‑buys (no expiry — counted as on‑offer via rollback price) |
 | Morrisons | Full | More Card price, multi‑buys |
 | M&S | Full | Multi‑buy offers (no expiry) |
-| Aldi | Partial | — |
+| Aldi | Full | Offer price + original price |
 | Lidl | Partial | — |
 | Waitrose | Partial | My Waitrose price |
 | Iceland | Partial | — |
