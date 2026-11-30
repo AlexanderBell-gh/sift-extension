@@ -2,19 +2,17 @@
 
 ## Session rules
 
-- **On startup skills**: `@caveman` at `full` intensity, all session, until told otherwise.
-- **Prefix every shell command with:** `rtk` — e.g. `rtk git log -5`.
-- **Prioritise implementation quality over code volume:** more code ≠ better code.
+- **ast-grep** Prefer `ast_grep_search` and `ast_grep_edit` over text `grep` or manual multi-file edits when matching or refactoring code structures.
 - **Only use these git commands**: `status`, `log`, `diff`, `diff --cached`, `show`, `blame`, `tag`. **Never use**: `commit`, `push`, `reset`, `rebase` or `amend`.
 
 ## CLI commands
 
 ```bash
-rtk pnpm install
-rtk pnpm run dev     # wxt dev — watch + HMR, writes .output/chrome-mv3/
-rtk pnpm run build   # wxt build — production bundle
-rtk pnpm run zip     # wxt zip — release artifact
-rtk pnpm run check   # node scripts/check-config.ts — store registry asserts, no DOM
+pnpm install
+pnpm run dev     # wxt dev — watch + HMR, writes .output/chrome-mv3/
+pnpm run build   # wxt build — production bundle
+pnpm run zip     # wxt zip — release artifact
+pnpm run check   # node scripts/check-config.ts — store registry asserts, no DOM
 ```
 
 No lint, test, typecheck or formatter exists. `wxt build` transpiles without `tsc`, so type errors ship silently — read changed types by hand. Load: `chrome://extensions` → Developer mode → Load unpacked → `.output/chrome-mv3/`.
