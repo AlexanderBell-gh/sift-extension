@@ -343,6 +343,10 @@ export const STORE_CONFIG: Record<string, StoreConfig> = {
     logo: '/Aldi_Logo.svg',
     hosts: ['aldi.co.uk'],
     matches: ['https://www.aldi.co.uk/*'],
+    // Current span holds the reduced price on offer; the sibling `del` holds
+    // the pre-offer figure, so this is a plain was-price, not a second offer slot.
+    price: ['.base-price__regular', '.base-price__discounted'],
+    was: ['.base-price__was-price'],
   },
 
   lidl: {
