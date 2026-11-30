@@ -343,10 +343,11 @@ export const STORE_CONFIG: Record<string, StoreConfig> = {
     logo: '/Aldi_Logo.svg',
     hosts: ['aldi.co.uk'],
     matches: ['https://www.aldi.co.uk/*'],
-    // Current span holds the reduced price on offer; the sibling `del` holds
-    // the pre-offer figure, so this is a plain was-price, not a second offer slot.
-    price: ['.base-price__regular', '.base-price__discounted'],
-    was: ['.base-price__was-price'],
+    // Current span carries the reduced price, so on an offer the original
+    // `base-price__was-price` becomes the regular price and the reduced figure
+    // fills the plain offer slot (same model as ASDA rollbacks).
+    price: ['.base-price__was-price', '.base-price__regular'],
+    offerPrice: ['.base-price__discounted'],
   },
 
   lidl: {

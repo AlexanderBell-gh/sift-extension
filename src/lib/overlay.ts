@@ -224,7 +224,7 @@ async function renderOverlay(product: ExtractedProduct) {
   const secondPrice = isOffer ? product.offer_price : product.loyalty_price;
   // Generic plain offers get the offer red; a store-named offer (ASDA
   // Rollback) keeps its store colour.
-  const secondColor = isOffer && !OFFER_LABELS[product.store] ? '#d50000' : storeColor;
+  const secondColor = isOffer && !OFFER_LABELS[product.store] ? '#d70000' : storeColor;
   const hasMultiBuy = !!product.offer_deal;
 
   const priceHtml = product.price != null
