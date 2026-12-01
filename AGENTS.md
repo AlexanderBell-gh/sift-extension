@@ -2,7 +2,7 @@
 
 ## Session rules
 
-- **ast-grep** Prefer `ast_grep_search` and `ast_grep_edit` over text `grep` or manual multi-file edits when matching or refactoring code structures.
+- **ast-grep** Prefer `tools.ast_grep_search` and `tools.ast_grep_edit` (via Code Mode `execute`) over text `grep` or manual multi-file edits when matching or refactoring code structures.
 - **Only use these git commands**: `status`, `log`, `diff`, `diff --cached`, `show`, `blame`, `tag`. **Never use**: `commit`, `push`, `reset`, `rebase` or `amend`.
 
 ## CLI commands
